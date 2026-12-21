@@ -10,6 +10,7 @@
 [![Modules](https://img.shields.io/badge/modules-13-ffaa00?style=flat-square&labelColor=0d1117)](https://github.com/zavetsec/ZLT)
 [![Rules](https://img.shields.io/badge/rules-42-ff6600?style=flat-square&labelColor=0d1117)](https://github.com/zavetsec/ZLT)
 [![License](https://img.shields.io/badge/license-MIT-aabbcc?style=flat-square&labelColor=0d1117)](LICENSE)
+[![lint](https://github.com/zavetsec/ZLT/actions/workflows/lint.yml/badge.svg)](https://github.com/zavetsec/ZLT/actions/workflows/lint.yml)
 
 </div>
 
