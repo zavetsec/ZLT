@@ -1276,7 +1276,6 @@ cat > "$REPORT_FILE" << HTMLEOF
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZLT | ${HOSTNAME_VAL}</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Rajdhani:wght@400;600;700&display=swap');
 
 :root {
   --bg-primary:   #0a0d10;
@@ -1294,8 +1293,8 @@ cat > "$REPORT_FILE" << HTMLEOF
   --text-main:    #c9d1d9;
   --text-dim:     #7a8694;
   --border:       #21262d;
-  --font-mono:    'JetBrains Mono', 'Courier New', monospace;
-  --font-ui:      'Rajdhani', 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace;
+  --font-ui:      'Rajdhani','Segoe UI','Bahnschrift','DejaVu Sans',sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
