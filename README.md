@@ -32,7 +32,7 @@ curl -sSO https://raw.githubusercontent.com/zavetsec/ZLT/main/ZLT.sh
 
 # Verify integrity before running (recommended)
 sha256sum ZLT.sh
-# compare against the SHA256 published in the release notes
+# compare with CHECKSUMS.txt in this repository (CI fails if it is out of date)
 
 # Run as root — interactive menu lets you pick the export format
 chmod +x ZLT.sh
@@ -364,7 +364,7 @@ The script is designed to be auditable and safe to run in sensitive environments
 - **Read-only collection.** It only *reads* host state. The only things written are the report and the optional exports (HTML, and — when requested — CSV / JSON / triage folder / tar.gz), all placed next to the script. Nothing on the host is modified or deleted.
 - **No external dependencies.** No curl-to-bash pipelines, no package installs, no Python modules. Pure bash and standard POSIX tools.
 - **Fully auditable.** Single-file, ~2000 lines of plain bash. Read it before you run it — it takes less time than deploying an agent.
-- **Integrity verification.** SHA256 checksums are published with each release. Verify before running on production hosts.
+- **Integrity verification.** The SHA256 of `ZLT.sh` is published in [CHECKSUMS.txt](CHECKSUMS.txt), and CI fails if it is out of date. Verify before running on production hosts.
 
 ---
 
